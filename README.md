@@ -1,111 +1,64 @@
 # Qatar Foundation Admin Portal – Opportunity Management System
 
-## 📌 Project Overview
-This project is a backend-driven Admin Portal developed using **Python Flask**. It enables administrators to securely manage opportunities with full authentication and CRUD functionality. The system ensures proper session handling, data persistence, and user-specific data access.
+## 📌 Overview
+
+A Flask-based admin portal that allows administrators to securely manage opportunities with authentication and full CRUD operations. The system ensures data persistence and user-specific access.
 
 ---
 
 ## 🚀 Features
 
-### 🔐 Authentication System
-- Admin Signup with validation
-- Secure Login with session management
-- Forgot Password (reset link generation with expiry)
-- Password validation (minimum length, match check)
-- Generic error messages for security
-
----
-
-### 📊 Opportunity Management
-- View all opportunities created by the logged-in admin
-- Add new opportunities with validation
-- Edit existing opportunities
-- Delete opportunities with confirmation
-- View detailed information of each opportunity
-
----
-
-### 🔒 Security Features
-- User-specific data isolation (admins cannot see others' data)
-- Session handling with “Remember Me” functionality
-- Password reset link expiry (1 hour)
-- No sensitive information exposure in errors
-
----
-
-### 💾 Data Handling
-- All data stored in database (no hardcoding)
-- Data persists after logout/login
-- Real-time updates without page refresh
+* Admin Signup, Login & Forgot Password
+* Session management with “Remember Me”
+* Add, View, Edit, Delete Opportunities
+* User-specific data (no cross-access)
+* Form validation & secure error handling
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Backend:** Python, Flask  
-- **Database:** SQLite / MySQL (based on implementation)  
-- **Frontend:** Pre-built UI (provided, unchanged)  
-- **Authentication:** Session-based authentication  
+* Python, Flask
+* SQLite / MySQL
+* HTML, CSS, JavaScript
 
 ---
 
-## 📂 Project Structure
+## ⚙️ Setup
 
-├── app.py
-├── routes/
-├── models/
-├── templates/
-├── static/
-├── database/
-└── requirements.txt
-
-
----
-
----
-
-## ⚙️ Installation & Setup
-
-### 1️⃣ Clone Repository
 ```bash
 git clone https://github.com/Manoj-B-S/Admin-Portal-for-Opportunity-Management-using-Python-Flask.git
 cd Admin-Portal-for-Opportunity-Management-using-Python-Flask
-
-```
----
-2️⃣ Create Virtual Environment
-python -m venv venv
-venv\Scripts\activate   # Windows
-source venv/bin/activate  # Mac/Linux
-
-3️⃣ Install Dependencies
 pip install -r requirements.txt
-4️⃣ Run Application
 python app.py
-5️⃣ Open in Browser
-http://127.0.0.1:5000/
+```
+
+Open: http://127.0.0.1:5000/
+
 ---
-###📸 Output Screenshots
-🔹 Login Page
 
-🔹 Signup Page
+## 📸 Screenshots
 
-🔹 Dashboard
+* Login Page
+<img width="1242" height="680" alt="image" src="https://github.com/user-attachments/assets/f00e7ca1-1495-46ba-bfd1-f29d92e75b3c" />
 
-🔹 Add Opportunity
+* Signup Page
+<img width="1153" height="839" alt="image" src="https://github.com/user-attachments/assets/721a66bc-e23d-4884-b410-ca59a5efb97f" />
 
-🔹 Opportunity Details
+* Dashboard
+<img width="1905" height="912" alt="image" src="https://github.com/user-attachments/assets/8d6af28e-a4cf-4eb5-ac04-496141caae1b" />
 
-🔹 Edit Opportunity
+* Add Opportunity
+<img width="1905" height="836" alt="image" src="https://github.com/user-attachments/assets/a53ae731-9b6e-48ac-bf16-3d55d0706acb" />
 
-🎯 Key Highlights
-Built backend logic without modifying UI
-Implemented secure authentication system
-Designed scalable CRUD architecture
-Ensured proper validation and error handling
-Followed real-world admin dashboard workflow
-📌 Future Enhancements
-Email integration for password reset
-JWT authentication
-Role-based access control
-API integration for frontend frameworks (React)
+* Edit / Delete Opportunity
+<img width="1868" height="857" alt="image" src="https://github.com/user-attachments/assets/74edebf7-9a73-463f-aa9e-4106235ce94b" />
+
+
+(Add images inside `screenshots/` folder)
+
+---
+
+## 👨‍💻 Author
+
+Manoj B S
