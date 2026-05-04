@@ -62,23 +62,31 @@ This project is a backend-driven Admin Portal developed using **Python Flask**. 
 
 ---
 
+---
+
 ## ⚙️ Installation & Setup
 
 ### 1️⃣ Clone Repository
 ```bash
 git clone https://github.com/Manoj-B-S/Admin-Portal-for-Opportunity-Management-using-Python-Flask.git
 cd Admin-Portal-for-Opportunity-Management-using-Python-Flask
-2️⃣ Create Virtual Environment
+
+```
+---
+###2️⃣ Create Virtual Environment
 python -m venv venv
 venv\Scripts\activate   # Windows
 source venv/bin/activate  # Mac/Linux
-3️⃣ Install Dependencies
+---
+###3️⃣ Install Dependencies
 pip install -r requirements.txt
-4️⃣ Run Application
+---
+###4️⃣ Run Application
 python app.py
-5️⃣ Open in Browser
+###5️⃣ Open in Browser
 http://127.0.0.1:5000/
-📸 Output Screenshots
+---
+###📸 Output Screenshots
 🔹 Login Page
 
 🔹 Signup Page
